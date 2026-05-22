@@ -4,6 +4,8 @@
     {
         static void Main()
         {
+            //Homework N3 - commschool
+
             //N1
 
             Console.Write("input: ");
@@ -74,13 +76,15 @@
                 Console.WriteLine();
             }
             Console.WriteLine();
-
+            
 
             //N5
             Console.Write("input number: ");
             double inputNum = Convert.ToDouble(Console.ReadLine());
             Console.WriteLine();
+
             Console.WriteLine($"Square of even numbers between 1 and {inputNum}: ");
+            Console.WriteLine();
             for(int i=1; i <= inputNum; i++)
             {
                 if (i % 2 == 0)

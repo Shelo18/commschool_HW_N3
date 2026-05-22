@@ -1,0 +1,14 @@
+C:\Users\nika3\OneDrive\Desktop\commschool_HW_N3\commschool_HW_N3\bin\Debug\net8.0\commschool_HW_N3.exe
+C:\Users\nika3\OneDrive\Desktop\commschool_HW_N3\commschool_HW_N3\bin\Debug\net8.0\commschool_HW_N3.deps.json
+C:\Users\nika3\OneDrive\Desktop\commschool_HW_N3\commschool_HW_N3\bin\Debug\net8.0\commschool_HW_N3.runtimeconfig.json
+C:\Users\nika3\OneDrive\Desktop\commschool_HW_N3\commschool_HW_N3\bin\Debug\net8.0\commschool_HW_N3.dll
+C:\Users\nika3\OneDrive\Desktop\commschool_HW_N3\commschool_HW_N3\bin\Debug\net8.0\commschool_HW_N3.pdb
+C:\Users\nika3\OneDrive\Desktop\commschool_HW_N3\commschool_HW_N3\obj\Debug\net8.0\commschool_HW_N3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nika3\OneDrive\Desktop\commschool_HW_N3\commschool_HW_N3\obj\Debug\net8.0\commschool_HW_N3.AssemblyInfoInputs.cache
+C:\Users\nika3\OneDrive\Desktop\commschool_HW_N3\commschool_HW_N3\obj\Debug\net8.0\commschool_HW_N3.AssemblyInfo.cs
+C:\Users\nika3\OneDrive\Desktop\commschool_HW_N3\commschool_HW_N3\obj\Debug\net8.0\commschool_HW_N3.csproj.CoreCompileInputs.cache
+C:\Users\nika3\OneDrive\Desktop\commschool_HW_N3\commschool_HW_N3\obj\Debug\net8.0\commschool_HW_N3.dll
+C:\Users\nika3\OneDrive\Desktop\commschool_HW_N3\commschool_HW_N3\obj\Debug\net8.0\refint\commschool_HW_N3.dll
+C:\Users\nika3\OneDrive\Desktop\commschool_HW_N3\commschool_HW_N3\obj\Debug\net8.0\commschool_HW_N3.pdb
+C:\Users\nika3\OneDrive\Desktop\commschool_HW_N3\commschool_HW_N3\obj\Debug\net8.0\commschool_HW_N3.genruntimeconfig.cache
+C:\Users\nika3\OneDrive\Desktop\commschool_HW_N3\commschool_HW_N3\obj\Debug\net8.0\ref\commschool_HW_N3.dll
